@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Project-Aether"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Project-Aether)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Project-Aether"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
